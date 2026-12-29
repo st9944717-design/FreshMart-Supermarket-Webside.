@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<!-- saved from url=(0031)http://127.0.0.1:5500/cart.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart | FreshMart Supermarket - Cart, Coupons &amp; Delivery Estimator</title>
+  <link rel="stylesheet" href="./Shopping Cart _ FreshMart Supermarket - Cart, Coupons &amp; Delivery Estimator 6_files/style.css">
+</head>
+<body>
+
+  <!-- ===== TOP ANNOUNCEMENT BAR ===== -->
+  <div class="top-bar">
+    <div class="container">
+      <span>🚚 Free Express Delivery on orders above ₹500 | Same-Day Dispatch before 6:00 PM</span>
+      <span>📞 +91 98765 43210 | 🕒 Open Daily: 7:00 AM – 10:30 PM | 📍 Pune, Maharashtra</span>
+    </div>
+  </div>
+
+  <!-- ===== MAIN HEADER ===== -->
+  <header class="main-header">
+    <div class="container header-inner">
+      <a href="http://127.0.0.1:5500/index.html" class="logo">🛒 Fresh<span>Mart</span></a>
+      <form class="search-bar" id="searchForm">
+        <input type="text" id="searchInput" placeholder="Search apples, milk, basmati rice, snacks, detergent...">
+        <button type="submit">Search</button>
+      </form>
+      <div class="header-actions">
+        <a href="http://127.0.0.1:5500/contact.html#cnt-stores" class="btn btn-outline" style="padding:7px 14px;font-size:0.85rem;">📍 Store Locator</a>
+        <a href="http://127.0.0.1:5500/cart.html" class="cart-btn">🛍 Cart (<span class="cart-count">0</span>)</a>
+      </div>
+    </div>
+
+    <!-- ===== MULTI-PAGE NAVIGATION BAR ===== -->
+    <nav class="navbar">
+      <div class="container">
+        <ul class="nav-menu">
+          <li class="nav-item">
+            <a href="http://127.0.0.1:5500/index.html" class="nav-link">Home ▾</a>
+            <ul class="dropdown">
+              <li><a href="http://127.0.0.1:5500/index.html#home-deals">Today's Deals &amp; Flash Sales</a></li>
+              <li><a href="http://127.0.0.1:5500/index.html#home-featured">Featured &amp; Bestsellers</a></li>
+              <li><a href="http://127.0.0.1:5500/index.html#home-bundles">Family Combo Packs</a></li>
+              <li><a href="http://127.0.0.1:5500/index.html#home-recipes">Quick Recipes &amp; Meal Kits</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="http://127.0.0.1:5500/about.html" class="nav-link">About ▾</a>
+            <ul class="dropdown">
+              <li><a href="http://127.0.0.1:5500/about.html#about-story">Our Story &amp; Mission</a></li>
+              <li><a href="http://127.0.0.1:5500/about.html#about-delivery">Service Areas &amp; Delivery Zones</a></li>
+              <li><a href="http://127.0.0.1:5500/about.html#about-timings">Store Timings &amp; Holidays</a></li>
+              <li><a href="http://127.0.0.1:5500/about.html#about-quality">Quality Guarantee &amp; Sourcing</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="http://127.0.0.1:5500/products.html" class="nav-link">Products ▾</a>
+            <ul class="dropdown">
+              <li><a href="http://127.0.0.1:5500/products.html#prod-catalog">All Products &amp; Search Results</a></li>
+              <li><a href="http://127.0.0.1:5500/products.html#prod-organic">Organic Produce</a></li>
+              <li><a href="http://127.0.0.1:5500/products.html#prod-bestsellers">Top Bestsellers</a></li>
+              <li><a href="http://127.0.0.1:5500/products.html#prod-new">New Arrivals</a></li>
+              <li><a href="http://127.0.0.1:5500/products.html#prod-bulk">Wholesale &amp; Bulk Packs</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="http://127.0.0.1:5500/categories.html" class="nav-link">Categories ▾</a>
+            <ul class="dropdown">
+              <li><a href="http://127.0.0.1:5500/categories.html#cat-all">All Categories Directory</a></li>
+              <li><a href="http://127.0.0.1:5500/categories.html#cat-fruits-veg">Fruits &amp; Vegetables</a></li>
+              <li><a href="http://127.0.0.1:5500/categories.html#cat-dairy">Dairy &amp; Bakery</a></li>
+              <li><a href="http://127.0.0.1:5500/categories.html#cat-grains">Grains, Rice &amp; Pulses</a></li>
+              <li><a href="http://127.0.0.1:5500/categories.html#cat-snacks-bev">Snacks &amp; Beverages</a></li>
+              <li><a href="http://127.0.0.1:5500/categories.html#cat-household">Household &amp; Personal Care</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="http://127.0.0.1:5500/cart.html" class="nav-link active">Cart ▾</a>
+            <ul class="dropdown">
+              <li><a href="http://127.0.0.1:5500/cart.html#cart-items">Shopping Cart</a></li>
+              <li><a href="http://127.0.0.1:5500/cart.html#cart-saved">Saved for Later &amp; Add-Ons</a></li>
+              <li><a href="http://127.0.0.1:5500/cart.html#cart-coupons">Promo Codes &amp; Coupons</a></li>
+              <li><a href="http://127.0.0.1:5500/cart.html#cart-shipping">Delivery Charges Estimator</a></li>
+              <li><a href="http://127.0.0.1:5500/cart.html#cart-wishlist">My Wishlist</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="http://127.0.0.1:5500/checkout.html" class="nav-link">Checkout ▾</a>
+            <ul class="dropdown">
+              <li><a href="http://127.0.0.1:5500/checkout.html#chk-form">Checkout Details</a></li>
+              <li><a href="http://127.0.0.1:5500/checkout.html#chk-address">Saved Delivery Addresses</a></li>
+              <li><a href="http://127.0.0.1:5500/checkout.html#chk-payment">Payment Methods Info</a></li>
+              <li><a href="http://127.0.0.1:5500/checkout.html#chk-slots">Delivery Time Slots</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="http://127.0.0.1:5500/contact.html" class="nav-link">Contact ▾</a>
+            <ul class="dropdown">
+              <li><a href="http://127.0.0.1:5500/contact.html#cnt-form">Contact Form &amp; Info</a></li>
+              <li><a href="http://127.0.0.1:5500/contact.html#cnt-stores">Store Locations</a></li>
+              <li><a href="http://127.0.0.1:5500/contact.html#cnt-faq">Frequently Asked Questions</a></li>
+              <li><a href="http://127.0.0.1:5500/contact.html#cnt-careers">Careers at FreshMart</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== PAGE BANNER ===== -->
+  <div class="page-banner">
+    <div class="container">
+      <h1>Your Shopping Cart &amp; Basket Summary</h1>
+      <p style="opacity:0.92;margin-bottom:8px;max-width:740px;">
+        Review your selected groceries, update item quantities, apply promo codes, estimate delivery charges,
+        or move items from your Saved for Later list and Wishlist directly into your cart.
+      </p>
+      <div class="breadcrumb"><a href="http://127.0.0.1:5500/index.html">Home</a> / Shopping Cart</div>
+    </div>
+  </div>
+
+  <!-- ===== SUB-PAGE QUICK JUMP PILLS ===== -->
+  <div class="container">
+    <div class="subnav-pills">
+      <a href="http://127.0.0.1:5500/cart.html#cart-items" class="pill active">1. Active Cart Items</a>
+      <a href="http://127.0.0.1:5500/cart.html#cart-saved" class="pill">2. Saved for Later &amp; Quick Add-Ons</a>
+      <a href="http://127.0.0.1:5500/cart.html#cart-coupons" class="pill">3. Promo Codes &amp; Coupons</a>
+      <a href="http://127.0.0.1:5500/cart.html#cart-shipping" class="pill">4. Delivery Charges Estimator</a>
+      <a href="http://127.0.0.1:5500/cart.html#cart-wishlist" class="pill">5. My Wishlist</a>
+    </div>
+  </div>
+
+  <!-- ===== FREE DELIVERY PROGRESS NOTICE ===== -->
+  <section class="section container" style="padding-top:8px;padding-bottom:10px;">
+    <div class="card" style="background:#eaf5ee;border-left:5px solid #1b8a3f;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+      <div>
+        <h4 style="color:#13682f;margin-bottom:4px;">🚚 Free Express Delivery on Orders Above ₹500</h4>
+        <p style="font-size:0.9rem;color:#374151;">Add everyday essentials below ₹500 to unlock ₹0 shipping, or use promo code <strong>FRESH100</strong> for first-time online orders.</p>
+      </div>
+      <a href="http://127.0.0.1:5500/products.html" class="btn btn-outline">← Continue Shopping</a>
+    </div>
+  </section>
+
+  <!-- ===== CART SUB-PAGE 1: ACTIVE SHOPPING CART ===== -->
+  <section class="section container" id="cart-items">
+    <h2 class="section-title">🛍 1. Selected Cart Items &amp; Totals</h2>
+    <p class="section-subtitle">Change quantities to automatically recalculate subtotals and grand total</p>
+
+    <div class="grid-2" style="align-items:start;grid-template-columns:1.6fr 0.8fr;">
+      <!-- Cart Table -->
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Product &amp; Unit</th>
+              <th>Unit Price</th>
+              <th>Quantity</th>
+              <th>Subtotal</th>
+              <th>Remove</th>
+            </tr>
+          </thead>
+          <tbody id="cartTableBody">
+            <!-- Populated dynamically by js/script.js -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Cart Summary Card -->
+      <div class="card">
+        <h3 style="color:#13682f;margin-bottom:14px;">Order Summary</h3>
+
+        <div style="display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #e5e7eb;">
+          <span>Items Subtotal</span>
+          <strong id="cartSubtotal">₹0</strong>
+        </div>
+
+        <div style="display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #e5e7eb;">
+          <span>Delivery Charges</span>
+          <strong id="cartDelivery">₹0</strong>
+        </div>
+
+        <div style="display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #e5e7eb;">
+          <span>Estimated GST</span>
+          <strong>Included</strong>
+        </div>
+
+        <div style="margin:14px 0;">
+          <label for="couponInput" style="font-weight:600;font-size:0.9rem;display:block;margin-bottom:6px;">Have a Promo Code?</label>
+          <div style="display:flex;gap:8px;">
+            <input type="text" id="couponInput" placeholder="e.g. FRESH100" style="flex:1;padding:8px 10px;border:1px solid #e5e7eb;border-radius:6px;">
+            <button type="button" class="btn btn-outline" onclick="alert('Demo coupon applied! Final discount is verified at Checkout.');">Apply</button>
+          </div>
+        </div>
+
+        <hr style="margin:12px 0;border:none;border-top:2px solid #e5e7eb;">
+
+        <div style="display:flex;justify-content:space-between;font-size:1.3rem;margin-bottom:16px;">
+          <span><strong>Grand Total</strong></span>
+          <strong style="color:#13682f;" id="cartGrandTotal">₹0</strong>
+        </div>
+
+        <a href="http://127.0.0.1:5500/checkout.html" class="btn btn-primary" style="width:100%;text-align:center;margin-bottom:10px;">
+          Proceed to Checkout →
+        </a>
+
+        <button type="button" class="btn btn-danger" style="width:100%;" onclick="if(confirm('Clear all items from your cart?')){localStorage.removeItem('freshmart_cart');updateCartBadge();renderCartTable();}">
+          Clear Entire Cart
+        </button>
+
+        <p style="font-size:0.82rem;color:#6b7280;margin-top:12px;text-align:center;">
+          🔒 Safe &amp; Secure Checkout | Easy 24-Hr Freshness Refunds
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CART SUB-PAGE 2: SAVED FOR LATER & QUICK ADD-ONS ===== -->
+  <section class="section" id="cart-saved" style="background:#eaf5ee;">
+    <div class="container">
+      <h2 class="section-title">💾 2. Saved for Later &amp; Frequently Added Items</h2>
+      <p class="section-subtitle">Quickly move popular daily groceries straight into your active cart with one click</p>
+
+      <div class="grid-4">
+        <div class="card product-card">
+          <div class="product-img">🍎</div>
+          <div class="product-body">
+            <div class="product-cat">Saved Item • Fruits</div>
+            <div class="product-title">Fresh Shimla Apples</div>
+            <div class="product-unit">Unit: 1 kg</div>
+            <div class="product-price">₹160</div>
+            <button class="btn btn-primary" onclick="addToCart(1)">Move to Cart</button>
+          </div>
+        </div>
+
+        <div class="card product-card">
+          <div class="product-img">🥛</div>
+          <div class="product-body">
+            <div class="product-cat">Saved Item • Dairy</div>
+            <div class="product-title">Full Cream Milk</div>
+            <div class="product-unit">Unit: 1 litre</div>
+            <div class="product-price">₹66</div>
+            <button class="btn btn-primary" onclick="addToCart(5)">Move to Cart</button>
+          </div>
+        </div>
+
+        <div class="card product-card">
+          <div class="product-img">🍞</div>
+          <div class="product-body">
+            <div class="product-cat">Saved Item • Bakery</div>
+            <div class="product-title">Whole Wheat Bread</div>
+            <div class="product-unit">Unit: 1 pack (400g)</div>
+            <div class="product-price">₹50</div>
+            <button class="btn btn-primary" onclick="addToCart(6)">Move to Cart</button>
+          </div>
+        </div>
+
+        <div class="card product-card">
+          <div class="product-img">🍚</div>
+          <div class="product-body">
+            <div class="product-cat">Saved Item • Grains</div>
+            <div class="product-title">Aged Basmati Rice</div>
+            <div class="product-unit">Unit: 1 kg</div>
+            <div class="product-price">₹145</div>
+            <button class="btn btn-primary" onclick="addToCart(7)">Move to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <h3 style="margin:28px 0 14px;">Quick Under-₹100 Cart Top-Ups</h3>
+      <div class="grid-4">
+        <div class="card product-card">
+          <div class="product-img">🍌</div>
+          <div class="product-body">
+            <div class="product-cat">Fruits</div>
+            <div class="product-title">Organic Bananas</div>
+            <div class="product-unit">Unit: 1 dozen</div>
+            <div class="product-price">₹60</div>
+            <button class="btn btn-outline" onclick="addToCart(2)">+ Add Item</button>
+          </div>
+        </div>
+
+        <div class="card product-card">
+          <div class="product-img">🍅</div>
+          <div class="product-body">
+            <div class="product-cat">Vegetables</div>
+            <div class="product-title">Farm Fresh Tomatoes</div>
+            <div class="product-unit">Unit: 1 kg</div>
+            <div class="product-price">₹45</div>
+            <button class="btn btn-outline" onclick="addToCart(3)">+ Add Item</button>
+          </div>
+        </div>
+
+        <div class="card product-card">
+          <div class="product-img">🥔</div>
+          <div class="product-body">
+            <div class="product-cat">Snacks</div>
+            <div class="product-title">Salted Potato Chips</div>
+            <div class="product-unit">Unit: 1 pack (150g)</div>
+            <div class="product-price">₹40</div>
+            <button class="btn btn-outline" onclick="addToCart(9)">+ Add Item</button>
+          </div>
+        </div>
+
+        <div class="card product-card">
+          <div class="product-img">🪥</div>
+          <div class="product-body">
+            <div class="product-cat">Personal Care</div>
+            <div class="product-title">Charcoal Toothpaste</div>
+            <div class="product-unit">Unit: 150 g pack</div>
+            <div class="product-price">₹95</div>
+            <button class="btn btn-outline" onclick="addToCart(16)">+ Add Item</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CART SUB-PAGE 3: PROMO CODES & COUPONS ===== -->
+  <section class="section container" id="cart-coupons">
+    <h2 class="section-title">🎟️ 3. Available Promo Codes &amp; Bank Offers</h2>
+    <p class="section-subtitle">Copy any eligible coupon code below and paste it inside your Order Summary box</p>
+
+    <div class="grid-3">
+      <div class="card" style="border:2px dashed #1b8a3f;">
+        <span style="background:#eaf5ee;color:#13682f;padding:4px 10px;border-radius:4px;font-weight:800;">FRESH100</span>
+        <h3 style="margin:10px 0 6px;">Flat ₹100 Off</h3>
+        <p style="font-size:0.9rem;color:#4b5563;margin-bottom:12px;">Valid on first online order above ₹699. Applicable on all categories except baby food.</p>
+        <button class="btn btn-outline" onclick="document.getElementById('couponInput').value='FRESH100';alert('Copied FRESH100 to coupon box!');">Copy Code</button>
+      </div>
+
+      <div class="card" style="border:2px dashed #f59e0b;">
+        <span style="background:#fef3c7;color:#92400e;padding:4px 10px;border-radius:4px;font-weight:800;">VEGGIE15</span>
+        <h3 style="margin:10px 0 6px;">15% Off Produce</h3>
+        <p style="font-size:0.9rem;color:#4b5563;margin-bottom:12px;">Save 15% up to ₹150 on fresh fruits and vegetables when order value exceeds ₹499.</p>
+        <button class="btn btn-outline" onclick="document.getElementById('couponInput').value='VEGGIE15';alert('Copied VEGGIE15 to coupon box!');">Copy Code</button>
+      </div>
+
+      <div class="card" style="border:2px dashed #2563eb;">
+        <span style="background:#dbeafe;color:#1e40af;padding:4px 10px;border-radius:4px;font-weight:800;">FAMILY200</span>
+        <h3 style="margin:10px 0 6px;">₹200 Off Bulk Ration</h3>
+        <p style="font-size:0.9rem;color:#4b5563;margin-bottom:12px;">Valid on monthly grocery carts above ₹1,999 including grains, oils, and household items.</p>
+        <button class="btn btn-outline" onclick="document.getElementById('couponInput').value='FAMILY200';alert('Copied FAMILY200 to coupon box!');">Copy Code</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CART SUB-PAGE 4: DELIVERY CHARGES ESTIMATOR ===== -->
+  <section class="section" id="cart-shipping" style="background:#ffffff;">
+    <div class="container">
+      <h2 class="section-title">🚚 4. Delivery Charges Estimator</h2>
+      <p class="section-subtitle">Transparent delivery pricing based on your cart value and distance zone</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Cart Value Slab</th>
+              <th>Zone A (0–4 km)</th>
+              <th>Zone B (4–7 km)</th>
+              <th>Zone C (7–10 km)</th>
+              <th>Zone D (10–15 km)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Below ₹300</strong></td>
+              <td>₹25</td>
+              <td>₹35</td>
+              <td>₹45</td>
+              <td>₹60</td>
+            </tr>
+            <tr>
+              <td><strong>₹300 – ₹499</strong></td>
+              <td><strong style="color:#13682f;">FREE</strong></td>
+              <td>₹30</td>
+              <td>₹40</td>
+              <td>₹50</td>
+            </tr>
+            <tr>
+              <td><strong>₹500 – ₹999</strong></td>
+              <td><strong style="color:#13682f;">FREE</strong></td>
+              <td><strong style="color:#13682f;">FREE</strong></td>
+              <td><strong style="color:#13682f;">FREE</strong></td>
+              <td>₹40</td>
+            </tr>
+            <tr>
+              <td><strong>₹1,000 &amp; Above</strong></td>
+              <td><strong style="color:#13682f;">FREE</strong></td>
+              <td><strong style="color:#13682f;">FREE</strong></td>
+              <td><strong style="color:#13682f;">FREE</strong></td>
+              <td><strong style="color:#13682f;">FREE</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CART SUB-PAGE 5: MY WISHLIST ===== -->
+  <section class="section container" id="cart-wishlist">
+    <h2 class="section-title">❤️ 5. My Wishlist</h2>
+    <p class="section-subtitle">Keep track of premium dry fruits, beverages, and household packs you plan to buy next</p>
+
+    <div class="grid-4">
+      <div class="card product-card">
+        <div class="product-img">🥜</div>
+        <div class="product-body">
+          <div class="product-cat">Wishlist • Snacks</div>
+          <div class="product-title">Roasted Almonds</div>
+          <div class="product-unit">Unit: 250 g pack</div>
+          <div class="product-price">₹320</div>
+          <button class="btn btn-primary" onclick="addToCart(10)">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="card product-card">
+        <div class="product-img">🧃</div>
+        <div class="product-body">
+          <div class="product-cat">Wishlist • Beverages</div>
+          <div class="product-title">Fresh Orange Juice</div>
+          <div class="product-unit">Unit: 1 litre</div>
+          <div class="product-price">₹110</div>
+          <button class="btn btn-primary" onclick="addToCart(11)">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="card product-card">
+        <div class="product-img">🧺</div>
+        <div class="product-body">
+          <div class="product-cat">Wishlist • Household</div>
+          <div class="product-title">Laundry Detergent Powder</div>
+          <div class="product-unit">Unit: 2 kg pack</div>
+          <div class="product-price">₹290</div>
+          <button class="btn btn-primary" onclick="addToCart(14)">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="card product-card">
+        <div class="product-img">🧼</div>
+        <div class="product-body">
+          <div class="product-cat">Wishlist • Personal Care</div>
+          <div class="product-title">Aloe Vera Herbal Shampoo</div>
+          <div class="product-unit">Unit: 340 ml</div>
+          <div class="product-price">₹210</div>
+          <button class="btn btn-primary" onclick="addToCart(15)">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <h3>🛒 FreshMart Supermarket</h3>
+        <p>Your trusted neighborhood grocery store offering farm-fresh produce, honest pricing, and fast home delivery since 2015.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="http://127.0.0.1:5500/index.html">Home</a></li>
+          <li><a href="http://127.0.0.1:5500/about.html">About Us</a></li>
+          <li><a href="http://127.0.0.1:5500/products.html">All Products</a></li>
+          <li><a href="http://127.0.0.1:5500/categories.html">Categories</a></li>
+          <li><a href="http://127.0.0.1:5500/cart.html">Shopping Cart</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Customer Support</h3>
+        <ul>
+          <li><a href="http://127.0.0.1:5500/checkout.html">Checkout &amp; Delivery Slots</a></li>
+          <li><a href="http://127.0.0.1:5500/contact.html">Contact Us</a></li>
+          <li><a href="http://127.0.0.1:5500/contact.html#cnt-faq">FAQs</a></li>
+          <li><a href="http://127.0.0.1:5500/about.html#about-delivery">Service Areas</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Store Info</h3>
+        <ul>
+          <li>📍 42 Market Yard Road, Main City Center</li>
+          <li>📞 +91 98765 43210</li>
+          <li>✉️ support@freshmart.example</li>
+          <li>🕒 7:00 AM – 10:30 PM (Daily)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 FreshMart Supermarket. All rights reserved.</div>
+  </footer>
+
+  <script src="./Shopping Cart _ FreshMart Supermarket - Cart, Coupons &amp; Delivery Estimator 6_files/script.js.download"></script>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>

@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<!-- saved from url=(0035)http://127.0.0.1:5500/chackout.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | FreshMart Supermarket - Delivery, Payment &amp; Time Slots</title>
+  <link rel="stylesheet" href="./Checkout _ FreshMart Supermarket - Delivery, Payment &amp; Time Slots 5_files/style.css">
+</head>
+<body>
+
+  <!-- ===== TOP ANNOUNCEMENT BAR ===== -->
+  <div class="top-bar">
+    <div class="container">
+      <span>🚚 Free Express Delivery on orders above ₹500 | Same-Day Dispatch before 6:00 PM</span>
+      <span>📞 +91 98765 43210 | 🕒 Open Daily: 7:00 AM – 10:30 PM | 📍 Pune, Maharashtra</span>
+    </div>
+  </div>
+
+  <!-- ===== MAIN HEADER ===== -->
+  <header class="main-header">
+    <div class="container header-inner">
+      <a href="http://127.0.0.1:5500/index.html" class="logo">🛒 Fresh<span>Mart</span></a>
+      <form class="search-bar" id="searchForm">
+        <input type="text" id="searchInput" placeholder="Search apples, milk, basmati rice, snacks, detergent...">
+        <button type="submit">Search</button>
+      </form>
+      <div class="header-actions">
+        <a href="http://127.0.0.1:5500/cart.html" class="btn btn-outline" style="padding:7px 14px;font-size:0.85rem;">← Back to Cart</a>
+        <a href="http://127.0.0.1:5500/cart.html" class="cart-btn">🛍 Cart (<span class="cart-count">0</span>)</a>
+      </div>
+    </div>
+
+    <!-- ===== MULTI-PAGE NAVIGATION BAR ===== -->
+    <nav class="navbar">
+      <div class="container">
+        <ul class="nav-menu">
+          <li class="nav-item">
+            <a href="http://127.0.0.1:5500/index.html" class="nav-link">Home ▾</a>
+            <ul class="dropdown">
+              <li><a href="http://127.0.0.1:5500/index.html#home-deals">Today's Deals &amp; Flash Sales</a></li>
+              <li><a href="http://127.0.0.1:5500/index.html#home-featured">Featured &amp; Bestsellers</a></li>
+              <li><a href="http://127.0.0.1:5500/index.html#home-bundles">Family Combo Packs</a></li>
+              <li><a href="http://127.0.0.1:5500/index.html#home-recipes">Quick Recipes &amp; Meal Kits</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="http://127.0.0.1:5500/about.html" class="nav-link">About ▾</a>
+            <ul class="dropdown">
+              <li><a href="http://127.0.0.1:5500/about.html#about-story">Our Story &amp; Mission</a></li>
+              <li><a href="http://127.0.0.1:5500/about.html#about-delivery">Service Areas &amp; Delivery Zones</a></li>
+              <li><a href="http://127.0.0.1:5500/about.html#about-timings">Store Timings &amp; Holidays</a></li>
+              <li><a href="http://127.0.0.1:5500/about.html#about-quality">Quality Guarantee &amp; Sourcing</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="http://127.0.0.1:5500/products.html" class="nav-link">Products ▾</a>
+            <ul class="dropdown">
+              <li><a href="http://127.0.0.1:5500/products.html#prod-catalog">All Products &amp; Search Results</a></li>
+              <li><a href="http://127.0.0.1:5500/products.html#prod-organic">Organic Produce</a></li>
+              <li><a href="http://127.0.0.1:5500/products.html#prod-bestsellers">Top Bestsellers</a></li>
+              <li><a href="http://127.0.0.1:5500/products.html#prod-new">New Arrivals</a></li>
+              <li><a href="http://127.0.0.1:5500/products.html#prod-bulk">Wholesale &amp; Bulk Packs</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="http://127.0.0.1:5500/categories.html" class="nav-link">Categories ▾</a>
+            <ul class="dropdown">
+              <li><a href="http://127.0.0.1:5500/categories.html#cat-all">All Categories Directory</a></li>
+              <li><a href="http://127.0.0.1:5500/categories.html#cat-fruits-veg">Fruits &amp; Vegetables</a></li>
+              <li><a href="http://127.0.0.1:5500/categories.html#cat-dairy">Dairy &amp; Bakery</a></li>
+              <li><a href="http://127.0.0.1:5500/categories.html#cat-grains">Grains, Rice &amp; Pulses</a></li>
+              <li><a href="http://127.0.0.1:5500/categories.html#cat-snacks-bev">Snacks &amp; Beverages</a></li>
+              <li><a href="http://127.0.0.1:5500/categories.html#cat-household">Household &amp; Personal Care</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="http://127.0.0.1:5500/cart.html" class="nav-link">Cart ▾</a>
+            <ul class="dropdown">
+              <li><a href="http://127.0.0.1:5500/cart.html#cart-items">Shopping Cart</a></li>
+              <li><a href="http://127.0.0.1:5500/cart.html#cart-saved">Saved for Later &amp; Add-Ons</a></li>
+              <li><a href="http://127.0.0.1:5500/cart.html#cart-coupons">Promo Codes &amp; Coupons</a></li>
+              <li><a href="http://127.0.0.1:5500/cart.html#cart-shipping">Delivery Charges Estimator</a></li>
+              <li><a href="http://127.0.0.1:5500/cart.html#cart-wishlist">My Wishlist</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="http://127.0.0.1:5500/checkout.html" class="nav-link active">Checkout ▾</a>
+            <ul class="dropdown">
+              <li><a href="http://127.0.0.1:5500/checkout.html#chk-form">Checkout Details &amp; Summary</a></li>
+              <li><a href="http://127.0.0.1:5500/checkout.html#chk-address">Saved Delivery Addresses</a></li>
+              <li><a href="http://127.0.0.1:5500/checkout.html#chk-payment">Payment Methods &amp; Billing</a></li>
+              <li><a href="http://127.0.0.1:5500/checkout.html#chk-slots">Delivery Time Slots</a></li>
+              <li><a href="http://127.0.0.1:5500/checkout.html#chk-success">Order Confirmation Preview</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="http://127.0.0.1:5500/contact.html" class="nav-link">Contact ▾</a>
+            <ul class="dropdown">
+              <li><a href="http://127.0.0.1:5500/contact.html#cnt-form">Contact Form &amp; Info</a></li>
+              <li><a href="http://127.0.0.1:5500/contact.html#cnt-stores">Store Locations</a></li>
+              <li><a href="http://127.0.0.1:5500/contact.html#cnt-faq">Frequently Asked Questions</a></li>
+              <li><a href="http://127.0.0.1:5500/contact.html#cnt-careers">Careers at FreshMart</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== PAGE BANNER ===== -->
+  <div class="page-banner">
+    <div class="container">
+      <h1>Express Checkout &amp; Order Confirmation</h1>
+      <p style="opacity:0.92;margin-bottom:8px;max-width:740px;">
+        Complete your grocery order with saved addresses, flexible payment boxes, GST billing options,
+        scheduled delivery slots, and instant demo order confirmation.
+      </p>
+      <div class="breadcrumb"><a href="http://127.0.0.1:5500/index.html">Home</a> / Checkout</div>
+    </div>
+  </div>
+
+  <!-- ===== SUB-PAGE QUICK JUMP PILLS ===== -->
+  <div class="container">
+    <div class="subnav-pills">
+      <a href="http://127.0.0.1:5500/chackout.html#chk-form" class="pill active">1. Checkout Details &amp; Summary</a>
+      <a href="http://127.0.0.1:5500/chackout.html#chk-address" class="pill">2. Saved Addresses</a>
+      <a href="http://127.0.0.1:5500/chackout.html#chk-payment" class="pill">3. Payment &amp; GST Boxes</a>
+      <a href="http://127.0.0.1:5500/chackout.html#chk-slots" class="pill">4. Delivery Time Slots</a>
+      <a href="http://127.0.0.1:5500/chackout.html#chk-success" class="pill">5. Confirmation Preview</a>
+    </div>
+  </div>
+
+  <!-- ===== CHECKOUT SUB-PAGE 1: MAIN CHECKOUT FORM & ORDER SUMMARY ===== -->
+  <section class="section container" id="chk-form">
+    <h2 class="section-title">🧾 1. Customer Details, Delivery Address &amp; Order Summary</h2>
+    <p class="section-subtitle">Verify your cart items on the right before placing your demo order</p>
+
+    <div class="grid-2" style="align-items:start;grid-template-columns:1.35fr 0.85fr;">
+      <!-- Main Checkout Form -->
+      <form class="card" onsubmit="handleCheckout(event)">
+        <h3 style="color:#13682f;margin-bottom:14px;">Delivery &amp; Contact Information</h3>
+
+        <div class="grid-2" style="gap:14px;">
+          <div class="form-group">
+            <label for="custName">Full Name *</label>
+            <input type="text" id="custName" required="" placeholder="e.g. Amit Kulkarni">
+          </div>
+          <div class="form-group">
+            <label for="custPhone">Phone Number *</label>
+            <input type="tel" id="custPhone" required="" placeholder="+91 98765 43210">
+          </div>
+        </div>
+
+        <div class="grid-2" style="gap:14px;">
+          <div class="form-group">
+            <label for="custEmail">Email for Receipt</label>
+            <input type="email" id="custEmail" placeholder="amit@example.com">
+          </div>
+          <div class="form-group">
+            <label for="custPincode">Pincode / Zone *</label>
+            <input type="text" id="custPincode" required="" placeholder="411037">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="custAddress">Complete Delivery Address *</label>
+          <textarea id="custAddress" rows="3" required="" placeholder="Flat/House No., Building Name, Street, Landmark, Area"></textarea>
+        </div>
+
+        <div class="grid-2" style="gap:14px;">
+          <div class="form-group">
+            <label for="deliverySlotSelect">Preferred Delivery Slot</label>
+            <select id="deliverySlotSelect">
+              <option>Today — 6:00 PM to 9:00 PM (Express)</option>
+              <option>Tomorrow — 7:00 AM to 10:00 AM (Morning)</option>
+              <option>Tomorrow — 10:30 AM to 1:30 PM (Mid-Day)</option>
+              <option>Tomorrow — 2:00 PM to 5:00 PM (Afternoon)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="paymentModeSelect">Payment Method (Demo)</label>
+            <select id="paymentModeSelect">
+              <option>Cash on Delivery (COD)</option>
+              <option>UPI / QR Code</option>
+              <option>Credit / Debit Card</option>
+              <option>NetBanking</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="deliveryNotes">Rider Instructions / Gate Code</label>
+          <input type="text" id="deliveryNotes" placeholder="e.g. Call on arrival, leave with security guard">
+        </div>
+
+        <div class="card" style="background:#f4f7f5;margin-bottom:16px;padding:14px;">
+          <label style="display:flex;align-items:center;gap:8px;font-size:0.9rem;cursor:pointer;margin-bottom:8px;">
+            <input type="checkbox" checked=""> Use same address for billing invoice
+          </label>
+          <label style="display:flex;align-items:center;gap:8px;font-size:0.9rem;cursor:pointer;margin-bottom:8px;">
+            <input type="checkbox"> Contactless doorstep drop-off requested
+          </label>
+          <label style="display:flex;align-items:center;gap:8px;font-size:0.9rem;cursor:pointer;">
+            <input type="checkbox"> Send WhatsApp &amp; SMS delivery status updates
+          </label>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:100%;padding:13px;font-size:1.05rem;">
+          ✅ Place Order (Demo)
+        </button>
+      </form>
+
+      <!-- Right Column: Order Summary + Extra Checkout Boxes -->
+      <div style="display:flex;flex-direction:column;gap:20px;">
+        <div class="card">
+          <h3 style="color:#13682f;margin-bottom:10px;">Order Summary</h3>
+          <div id="checkoutSummary" style="margin:10px 0;"></div>
+          <div style="display:flex;justify-content:space-between;padding:8px 0;color:#4b5563;font-size:0.92rem;">
+            <span>Delivery Charges</span>
+            <span>Free above ₹500 / ₹40 below</span>
+          </div>
+          <hr style="margin:10px 0;border:none;border-top:2px solid #e5e7eb;">
+          <p style="display:flex;justify-content:space-between;font-size:1.3rem;">
+            <span>Total Payable:</span><strong style="color:#13682f;" id="checkoutTotal">₹0</strong>
+          </p>
+        </div>
+
+        <div class="card" style="background:#eaf5ee;">
+          <h4 style="color:#13682f;margin-bottom:8px;">🎁 Gift / Substitution Box</h4>
+          <p style="font-size:0.88rem;color:#374151;margin-bottom:10px;">If a seasonal fruit or brand is out of stock, how should we handle it?</p>
+          <select style="width:100%;padding:9px;border:1px solid #d1d5db;border-radius:6px;background:#fff;">
+            <option>Replace with similar quality item</option>
+            <option>Call me before substituting</option>
+            <option>Refund only that item</option>
+          </select>
+        </div>
+
+        <div class="card">
+          <h4 style="margin-bottom:8px;">🛡️ Freshness &amp; Safety Promise</h4>
+          <ul style="list-style:none;font-size:0.88rem;color:#4b5563;display:flex;flex-direction:column;gap:6px;">
+            <li>• Tamper-evident sealed dairy &amp; grain packs</li>
+            <li>• Instant refund for damaged or missing items</li>
+            <li>• Digital itemized bill sent immediately</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CHECKOUT SUB-PAGE 2: SAVED DELIVERY ADDRESSES ===== -->
+  <section class="section" id="chk-address" style="background:#eaf5ee;">
+    <div class="container">
+      <h2 class="section-title">📍 2. Saved Delivery Addresses &amp; Quick Fill</h2>
+      <p class="section-subtitle">Click "Use This Address" to populate the checkout address box automatically</p>
+
+      <div class="grid-3">
+        <div class="card">
+          <span style="background:#1b8a3f;color:#fff;padding:3px 10px;border-radius:20px;font-size:0.78rem;font-weight:700;">HOME</span>
+          <h3 style="margin:10px 0 6px;">Amit Kulkarni</h3>
+          <p style="font-size:0.9rem;color:#4b5563;">Flat 402, Green Valley Apartments, Bibwewadi Road, Pune – 411037</p>
+          <p style="font-size:0.85rem;color:#6b7280;margin:8px 0;">📞 +91 98765 43210</p>
+          <button type="button" class="btn btn-outline" onclick="document.getElementById('custName').value='Amit Kulkarni';document.getElementById('custPhone').value='+91 98765 43210';document.getElementById('custPincode').value='411037';document.getElementById('custAddress').value='Flat 402, Green Valley Apartments, Bibwewadi Road, Pune - 411037';showToast('Home address applied!');">
+            Use This Address
+          </button>
+        </div>
+
+        <div class="card">
+          <span style="background:#f59e0b;color:#111827;padding:3px 10px;border-radius:20px;font-size:0.78rem;font-weight:700;">OFFICE</span>
+          <h3 style="margin:10px 0 6px;">TechPark Pantry Desk</h3>
+          <p style="font-size:0.9rem;color:#4b5563;">Tower B, 6th Floor, Near Market Yard Junction, Pune – 411042</p>
+          <p style="font-size:0.85rem;color:#6b7280;margin:8px 0;">📞 +91 98220 11223</p>
+          <button type="button" class="btn btn-outline" onclick="document.getElementById('custName').value='TechPark Pantry Desk';document.getElementById('custPhone').value='+91 98220 11223';document.getElementById('custPincode').value='411042';document.getElementById('custAddress').value='Tower B, 6th Floor, Near Market Yard Junction, Pune - 411042';showToast('Office address applied!');">
+            Use This Address
+          </button>
+        </div>
+
+        <div class="card">
+          <span style="background:#2563eb;color:#fff;padding:3px 10px;border-radius:20px;font-size:0.78rem;font-weight:700;">FAMILY</span>
+          <h3 style="margin:10px 0 6px;">Sunita Kulkarni</h3>
+          <p style="font-size:0.9rem;color:#4b5563;">House 18, Shantinagar Society, Kothrud, Pune – 411038</p>
+          <p style="font-size:0.85rem;color:#6b7280;margin:8px 0;">📞 +91 97654 32109</p>
+          <button type="button" class="btn btn-outline" onclick="document.getElementById('custName').value='Sunita Kulkarni';document.getElementById('custPhone').value='+91 97654 32109';document.getElementById('custPincode').value='411038';document.getElementById('custAddress').value='House 18, Shantinagar Society, Kothrud, Pune - 411038';showToast('Family address applied!');">
+            Use This Address
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CHECKOUT SUB-PAGE 3: PAYMENT METHODS & GST BILLING BOXES ===== -->
+  <section class="section container" id="chk-payment">
+    <h2 class="section-title">💳 3. Payment Methods &amp; Billing Boxes</h2>
+    <p class="section-subtitle">Demo payment boxes for UI completeness—no real card or UPI charge occurs</p>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>📱 UPI / QR Code Box</h3>
+        <p style="font-size:0.9rem;color:#4b5563;margin:8px 0 12px;">Pay instantly using GPay, PhonePe, Paytm, or BHIM UPI.</p>
+        <div class="form-group">
+          <label>Enter UPI ID (Demo)</label>
+          <input type="text" placeholder="yourname@okicici">
+        </div>
+        <button type="button" class="btn btn-outline" onclick="alert('Demo UPI ID verified for preview.')">Verify UPI ID</button>
+      </div>
+
+      <div class="card">
+        <h3>💳 Credit / Debit Card Box</h3>
+        <p style="font-size:0.9rem;color:#4b5563;margin:8px 0 12px;">Supports Visa, Mastercard, and RuPay domestic cards.</p>
+        <div class="form-group">
+          <label>Card Number (Demo)</label>
+          <input type="text" placeholder="XXXX XXXX XXXX 1234">
+        </div>
+        <div class="grid-2" style="gap:12px;">
+          <div class="form-group">
+            <label>Expiry (MM/YY)</label>
+            <input type="text" placeholder="08/29">
+          </div>
+          <div class="form-group">
+            <label>CVV</label>
+            <input type="password" placeholder="•••">
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>💵 Cash on Delivery (COD) Box</h3>
+        <p style="font-size:0.9rem;color:#4b5563;margin:8px 0;">
+          Pay in cash or scan the rider's QR code at your doorstep after inspecting your grocery bags.
+          Available for orders up to ₹5,000.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>🧾 GST Business Invoice Box</h3>
+        <p style="font-size:0.9rem;color:#4b5563;margin:8px 0 12px;">Ordering for an office, cafe, or hostel? Add GST details below.</p>
+        <div class="form-group">
+          <label>Company / Business Name</label>
+          <input type="text" placeholder="Optional business name">
+        </div>
+        <div class="form-group">
+          <label>GSTIN Number</label>
+          <input type="text" placeholder="e.g. 27AABCU9603R1ZM">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CHECKOUT SUB-PAGE 4: DELIVERY TIME SLOTS ===== -->
+  <section class="section" id="chk-slots" style="background:#ffffff;">
+    <div class="container">
+      <h2 class="section-title">⏰ 4. Scheduled Delivery Time Slots</h2>
+      <p class="section-subtitle">Choose a convenient arrival window for fresh and frozen groceries</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Slot Name</th>
+              <th>Time Window</th>
+              <th>Availability</th>
+              <th>Slot Fee</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Morning Fresh</strong></td>
+              <td>7:00 AM – 10:00 AM</td>
+              <td><span style="color:#13682f;font-weight:700;">Available</span></td>
+              <td>FREE (above ₹500)</td>
+              <td><button type="button" class="btn btn-outline" onclick="document.getElementById('deliverySlotSelect').value='Tomorrow — 7:00 AM to 10:00 AM (Morning)';showToast('Morning slot selected!');">Select</button></td>
+            </tr>
+            <tr>
+              <td><strong>Mid-Day</strong></td>
+              <td>10:30 AM – 1:30 PM</td>
+              <td><span style="color:#13682f;font-weight:700;">Available</span></td>
+              <td>FREE (above ₹500)</td>
+              <td><button type="button" class="btn btn-outline" onclick="document.getElementById('deliverySlotSelect').value='Tomorrow — 10:30 AM to 1:30 PM (Mid-Day)';showToast('Mid-Day slot selected!');">Select</button></td>
+            </tr>
+            <tr>
+              <td><strong>Afternoon</strong></td>
+              <td>2:00 PM – 5:00 PM</td>
+              <td><span style="color:#13682f;font-weight:700;">Available</span></td>
+              <td>FREE (above ₹500)</td>
+              <td><button type="button" class="btn btn-outline" onclick="document.getElementById('deliverySlotSelect').value='Tomorrow — 2:00 PM to 5:00 PM (Afternoon)';showToast('Afternoon slot selected!');">Select</button></td>
+            </tr>
+            <tr>
+              <td><strong>Evening Express</strong></td>
+              <td>6:00 PM – 9:00 PM</td>
+              <td><span style="color:#d97706;font-weight:700;">Filling Fast</span></td>
+              <td>FREE (above ₹500)</td>
+              <td><button type="button" class="btn btn-outline" onclick="document.getElementById('deliverySlotSelect').value='Today — 6:00 PM to 9:00 PM (Express)';showToast('Evening Express slot selected!');">Select</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CHECKOUT SUB-PAGE 5: ORDER CONFIRMATION PREVIEW ===== -->
+  <section class="section container" id="chk-success">
+    <div class="card" style="background:linear-gradient(120deg,#13682f,#1b8a3f);color:#fff;padding:32px;">
+      <h2>🎉 5. Demo Order Confirmation Preview</h2>
+      <p style="margin:10px 0 18px;opacity:0.95;">
+        When you click <strong>Place Order (Demo)</strong> above, your local cart clears and displays a confirmation
+        alert. Sample receipt status: <strong>Order #FM-2026-8841</strong> • Packing at Market Yard Hub • Rider assigned within 15 mins.
+      </p>
+      <a href="http://127.0.0.1:5500/products.html" class="btn btn-secondary">Shop More Groceries</a>
+      <a href="http://127.0.0.1:5500/contact.html" class="btn btn-outline" style="color:#fff;border-color:#fff;margin-left:10px;">Need Order Help?</a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <h3>🛒 FreshMart Supermarket</h3>
+        <p>Your trusted neighborhood grocery store offering farm-fresh produce, honest pricing, and fast home delivery since 2015.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="http://127.0.0.1:5500/index.html">Home</a></li>
+          <li><a href="http://127.0.0.1:5500/about.html">About Us</a></li>
+          <li><a href="http://127.0.0.1:5500/products.html">All Products</a></li>
+          <li><a href="http://127.0.0.1:5500/categories.html">Categories</a></li>
+          <li><a href="http://127.0.0.1:5500/cart.html">Shopping Cart</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Customer Support</h3>
+        <ul>
+          <li><a href="http://127.0.0.1:5500/checkout.html">Checkout &amp; Delivery Slots</a></li>
+          <li><a href="http://127.0.0.1:5500/contact.html">Contact Us</a></li>
+          <li><a href="http://127.0.0.1:5500/contact.html#cnt-faq">FAQs</a></li>
+          <li><a href="http://127.0.0.1:5500/about.html#about-delivery">Service Areas</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Store Info</h3>
+        <ul>
+          <li>📍 42 Market Yard Road, Main City Center</li>
+          <li>📞 +91 98765 43210</li>
+          <li>✉️ support@freshmart.example</li>
+          <li>🕒 7:00 AM – 10:30 PM (Daily)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 FreshMart Supermarket. All rights reserved.</div>
+  </footer>
+
+  <script src="./Checkout _ FreshMart Supermarket - Delivery, Payment &amp; Time Slots 5_files/script.js.download"></script>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
